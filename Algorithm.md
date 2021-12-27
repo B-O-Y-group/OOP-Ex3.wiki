@@ -8,7 +8,7 @@ example : // > > > todo add image of graph and see how much it cost from node 1 
 
 Run time of the algorithm is: 
 
-
+you can see the algorithm here: (https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/GraphAlgo.py#L93)
 
 
 * ## TSP
