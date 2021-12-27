@@ -1,4 +1,4 @@
-* ## shortest_path
+* ## Shortest Path
 
 This algorithm returns the shortest path from node id1 to node id2 using Dijkstra's Algorithm
 
@@ -16,4 +16,4 @@ you can see the algorithm here: [shortest_path](https://github.com/B-O-Y-group/O
 
 
 
-* ## CenterPoint
+* ## Center Point
