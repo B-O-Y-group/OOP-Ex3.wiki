@@ -8,6 +8,6 @@ The current project deals with " Directed weighted graph " in python
 ***The algorithms we will examine on the graph:***
 
 * [shortest_path](https://github.com/B-O-Y-group/OOP-Ex3/wiki/Algorithm#shortest_path)
-* [TSP](https://github.com/B-O-Y-group/OOP-Ex3/wiki/Algorithm#shortest_path)
-* [CenterPoint](https://github.com/B-O-Y-group/OOP-Ex3/wiki/Algorithm#shortest_path)
+* [TSP](https://github.com/B-O-Y-group/OOP-Ex3/wiki/Algorithm#tsp)
+* [CenterPoint](https://github.com/B-O-Y-group/OOP-Ex3/wiki/Algorithm#centerpoint)
 
