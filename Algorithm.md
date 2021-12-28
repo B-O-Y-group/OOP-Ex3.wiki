@@ -6,6 +6,8 @@ The algorithm shows the total weight of all the edges we passed, and also return
 
 example : // > > > todo add image of graph and see how much it cost from node 1 to node 2, also show the movement 
 
+
+
 Running time: 
 V = vertex
 E = edges
