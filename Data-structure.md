@@ -14,13 +14,13 @@ Code: [e_size](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py
 
 Returns all vertices in the graph using a dictionary
 
-Code: [get all v](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L27)
+Code: [get_all_v](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L27)
 
 * ### all in edges of node
 
 Returns all edges incoming in to the same vertex, assuming the vertex is the **dest**
 
-Code: [all in edges of node](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L30)
+Code: [all_in_edges_of_node](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L30)
 
 * ### all out edges of the node
 
@@ -43,22 +43,22 @@ Code: [get_mc](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py
 
 Adds an edge to the graph
 
-Code: [add edge](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L43)
+Code: [add_edge](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L43)
 
 * ### add node
 
 Adds a node to the graph
 
-Code: [add node](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L75)
+Code: [add_node](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L75)
 
 * ### remove node
 
 Removes a node from the graph
 
-Code: [remove node](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L85)
+Code: [remove_node](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L85)
 
 * ### remove edge
 
 Removes an edge from the graph.
 
-Code: [remove edge](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L100)
+Code: [remove_edge](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L100)
