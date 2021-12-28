@@ -1,3 +1,6 @@
+![](https://github.com/B-O-Y-group/OOP-Ex3/blob/Oron/wiki/%D7%9E%D7%A6%D7%92%D7%AA1_717x403.jpeg)
+
+
 ### vertices size
 
 * Returns the number of vertices in the graph
