@@ -1,36 +1,36 @@
-* ### vertices size
+### vertices size
 
-Returns the number of vertices in the graph
+* Returns the number of vertices in the graph
 
 Code: [v_size](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L15)
 
-* ### edges size
+### edges size
 
-Returns the number of edges in the graph
+* Returns the number of edges in the graph
 
 Code: [e_size](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L19)
 
-* ### get all vertices
+### get all vertices
 
-Returns all vertices in the graph using a dictionary
+* Returns all vertices in the graph using a dictionary
 
 Code: [get_all_v](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L27)
 
-* ### all in edges of node
+### all in edges of a node
 
-Returns all edges incoming in to the same vertex, assuming the vertex is the **dest**
+* Returns all edges incoming in to the same vertex, assuming the vertex is the **dest**
 
 Code: [all_in_edges_of_node](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L30)
 
-* ### all out edges of the node
+### all out edges of the node
 
-Returns all edges coming out to the same vertex, assuming the vertex is the **src**
+* Returns all edges coming out to the same vertex, assuming the vertex is the **src**
 
 Code: [all_out_edges_of_node](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L35)
 
-* ### get mc
+### get mc
 
-count every change in the graph including 
+* count every change in the graph including 
 
 1. add node
 2. add edge
@@ -39,26 +39,26 @@ count every change in the graph including
 
 Code: [get_mc](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L40)
 
-* ### add edge
+### add edge
 
-Adds an edge to the graph
+* Adds an edge to the graph
 
 Code: [add_edge](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L43)
 
-* ### add node
+### add node
 
-Adds a node to the graph
+* Adds a node to the graph
 
 Code: [add_node](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L75)
 
-* ### remove node
+### remove node
 
-Removes a node from the graph
+* Removes a node from the graph
 
 Code: [remove_node](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L85)
 
-* ### remove edge
+### remove edge
 
-Removes an edge from the graph.
+* Removes an edge from the graph.
 
 Code: [remove_edge](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L100)
