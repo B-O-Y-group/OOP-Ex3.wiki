@@ -12,19 +12,19 @@ Code: [e_size](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py
 
 ### get all vertices
 
-* Returns all vertices in the graph using a dictionary
+* Returns all vertices in the graph using a dictionary (key = vertex id, value = vertex data)
 
 Code: [get_all_v](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L27)
 
 ### all in edges of a node
 
-* Returns all edges incoming in to the same vertex, assuming the vertex is the **dest**
+* Returns all edges incoming into the same vertex, assuming the vertex is the **dest**
 
 Code: [all_in_edges_of_node](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L30)
 
 ### all out edges of the node
 
-* Returns all edges coming out to the same vertex, assuming the vertex is the **src**
+* Returns all edges that are connected to a single vertex where the vertex represents the src in each of those edges
 
 Code: [all_out_edges_of_node](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L35)
 
