@@ -1,19 +1,39 @@
-* ## v size(https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L15)
+* ### v size
 
-* ## e size(https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L19)
+[v_size](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L15)
 
-* ## get all v(https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L27)
+* ### e size
 
-* ## all in edges of node(https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L30)
+[e_size](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L19)
 
-* ## all out edges of node(https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L35)
+* ### get all v
 
-* ## get mc(https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L40)
+[get all v](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L27)
 
-* ## add edge(https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L43)
+* ### all in edges of node
 
-* ## add node(https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L75)
+[all in edges of node](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L30)
 
-* ## remove node(https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L85)
+* ### all out edges of the node
 
-* ## remove edge(https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L100)
+[all_out_edges_of_node](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L35)
+
+* ### get mc
+
+[get_mc](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L40)
+
+* ### add edge
+
+[add edge](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L43)
+
+* ### add node
+
+[add node](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L75)
+
+* ### remove node
+
+[remove node](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L85)
+
+* ### remove edge
+
+[remove edge](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/DiGraph.py#L100)
