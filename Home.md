@@ -6,7 +6,7 @@
 The current project deals with " Directed weighted graph " in python 
 
 
-* The data structure on which the graph is built is in a dictionary of a dictionary where the first dictionary represents "In edges" and "out edges" of vertexes of the graph that each edge between two vertices has weight.
+* The data structure on which the graph is built is in a dictionary of nodes and two dictionaries of "In edges", "out edges" of vertexes of the graph that each edge between two vertices has weight.(contain node src: dest -> edge weight).
 
 ***The algorithms we will examine on the graph:***
 
