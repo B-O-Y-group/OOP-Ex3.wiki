@@ -15,13 +15,13 @@ We will use a priority queue so we can pull the smallest value and put it on the
 # Algorithm in the graphical interface
 
 
-* ### choose src node
+* ### Choose src node
 ![](https://github.com/B-O-Y-group/OOP-Ex3/blob/Oron/wiki/%D7%91%D7%97%D7%99%D7%A8%D7%AA%20src_800x417.jpeg)
 
-* ### choose dest node
+* ### Choose dest node
 ![](https://github.com/B-O-Y-group/OOP-Ex3/blob/Oron/wiki/%D7%91%D7%97%D7%99%D7%A8%D7%AA%20dest_800x418.jpeg)
 
-* ### final results 
+* ### Final results 
 ![](https://github.com/B-O-Y-group/OOP-Ex3/blob/Oron/wiki/%D7%AA%D7%95%D7%A6%D7%90%D7%94%20%D7%A1%D7%95%D7%A4%D7%99%D7%AA%20%D7%A9%D7%9C%20shortest_800x417.jpeg)
 
 
@@ -47,18 +47,18 @@ Running time: O(2^n*n^2)
 
 # Algorithm in the graphical interface:
 
-* ### start choosing nodes for tsp
+* ### Start choosing nodes for tsp
 ![](https://github.com/B-O-Y-group/OOP-Ex3/blob/Oron/wiki/b1888143-11fe-473f-8a9b-2ae164d6788f_784x409.jpeg)
 
 
-* ### after choosing nodes one by one , click start 
+* ### After choosing nodes one by one , click start 
 ![](https://github.com/B-O-Y-group/OOP-Ex3/blob/Oron/wiki/d38e26f9-5765-484a-a570-f5236b46ee10_784x408.jpeg)
 
 
 * ### Final results when clicking start
 ![](https://github.com/B-O-Y-group/OOP-Ex3/blob/Oron/wiki/27e49846-fb74-4c4e-b859-ce931e59ed8e_784x409.jpeg)
 
-you can see the code we wrote here: [TSP](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/GraphAlgo.py#L255)
+You can see the code we wrote here: [TSP](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/GraphAlgo.py#L255)
 
 * ## Center Point
 
