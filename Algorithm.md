@@ -55,7 +55,7 @@ Running time: O(2^n*n^2)
 ![](https://github.com/B-O-Y-group/OOP-Ex3/blob/Oron/wiki/d38e26f9-5765-484a-a570-f5236b46ee10_784x408.jpeg)
 
 
-* ### Final results when clicking start
+* ### Final results after clicked start
 ![](https://github.com/B-O-Y-group/OOP-Ex3/blob/Oron/wiki/27e49846-fb74-4c4e-b859-ce931e59ed8e_784x409.jpeg)
 
 You can see the code we wrote here: [TSP](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/GraphAlgo.py#L255)
