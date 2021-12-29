@@ -12,7 +12,17 @@ We will use a priority queue so we can pull the smallest value and put it on the
 
 
 
-example : // > > > todo add image of graph and see how much it cost from node 1 to node 2, also show the movement 
+# Algorithm in the graphical interface
+
+
+* choose src node
+![](https://github.com/B-O-Y-group/OOP-Ex3/blob/Oron/wiki/%D7%91%D7%97%D7%99%D7%A8%D7%AA%20src_800x417.jpeg)
+
+* choose dest node
+![](https://github.com/B-O-Y-group/OOP-Ex3/blob/Oron/wiki/%D7%91%D7%97%D7%99%D7%A8%D7%AA%20dest_800x418.jpeg)
+
+* final results 
+![](https://github.com/B-O-Y-group/OOP-Ex3/blob/Oron/wiki/%D7%AA%D7%95%D7%A6%D7%90%D7%94%20%D7%A1%D7%95%D7%A4%D7%99%D7%AA%20%D7%A9%D7%9C%20shortest_800x417.jpeg)
 
 
 
