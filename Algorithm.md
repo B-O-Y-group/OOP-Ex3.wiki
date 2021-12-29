@@ -33,7 +33,7 @@ Given a specific list of vertices that must be passed, we must have the lowest w
 We will go over each vertex in the list, we will use an auxiliary function to check the shortest path from the same vertex to any other vertex in the list, As we did in shortest_path. So that we get a path that does not include the same vertex.
 We will then take the route with the lowest weight of all the routes we received
 
-Running time: O(
+Running time: O(2^n*n^2)
 
 you can see the code we wrote here: [TSP](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/GraphAlgo.py#L255)
 
