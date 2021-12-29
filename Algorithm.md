@@ -4,6 +4,14 @@ This algorithm returns the shortest path from node source to node destination us
 
 The algorithm shows the total weight of all the edges we passed, and also returns the transition from the first vertex to the last vertex
 
+* How to implement the algorithm:
+Creating a new list, into which we will enter all the vertices we will go through,
+first, the src vertex will have a value of 0, so we know from which to start,
+the other vertices will have an infinite value and in each iteration, we will check whether the edge value + the vertex value we have is smaller than the current vertex that we are on.
+We will use a priority queue so we can pull the smallest value and put it on the list so we can ensure we get the shortest way.
+
+
+
 example : // > > > todo add image of graph and see how much it cost from node 1 to node 2, also show the movement 
 
 
@@ -19,12 +27,23 @@ You can see the code we wrote here: [shortest_path](https://github.com/B-O-Y-gro
 
 * ## TSP
 
+Given a specific list of vertices that must be passed, we must have the lowest weight.
 
+* How to implement the algorithm:
+We will go over each vertex in the list, we will use an auxiliary function to check the shortest path from the same vertex to any other vertex in the list, As we did in shortest_path. So that we get a path that does not include the same vertex.
+We will then take the route with the lowest weight of all the routes we received
 
+Running time: O(
 
 * ## Center Point
 
 This algorithm uses Dijkstra (all_path) and searches for each node the maximum weight from it to any other vertex and then searches for the minimum of each weight from each of the maximum weights.
+
+* How to implement the algorithm:
+To find the center we will use all the paths as opposed to the shortest_path algorithm, which is defined for one specific path.
+That is, we will examine the weight of paths between each vertex and vertex in the graph.
+We will take the path with the largest weight we found from each vertex.
+We will then select the path with the minimum weight from among all the routes with the maximum weight using the priority queue. 
 
 The algorithm return id of Node with the minimum from the maximum group of weight, and value (weight)
 
