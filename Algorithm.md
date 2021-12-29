@@ -22,7 +22,7 @@ E = edges
 Because the graph is strongly connected (its means we have E => V-1) the running time is O(VlogE).
  
 
-You can see the code we wrote here: [shortest_path](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/GraphAlgo.py#L93)
+You can see the code we wrote here: [shortest_path](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/GraphAlgo.py#L117)
 
 
 * ## TSP
@@ -51,7 +51,7 @@ The algorithm return id of Node with the minimum from the maximum group of weigh
 
 Running time: O(V*VlogE)
 
-You can see the code we wrote here: [Center_point](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/GraphAlgo.py#L184)
+You can see the code we wrote here: [Center_point](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/GraphAlgo.py#L186)
 
 
 
