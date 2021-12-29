@@ -47,7 +47,16 @@ Running time: O(2^n*n^2)
 
 # Algorithm in the graphical interface:
 
-![](https://github.com/B-O-Y-group/OOP-Ex3/blob/Oron/wiki/tsp.png)
+* ### start choosing nodes for tsp
+![](https://github.com/B-O-Y-group/OOP-Ex3/blob/Oron/wiki/b1888143-11fe-473f-8a9b-2ae164d6788f_784x409.jpeg)
+
+
+* ### after choosing nodes one by one , click start 
+![](https://github.com/B-O-Y-group/OOP-Ex3/blob/Oron/wiki/d38e26f9-5765-484a-a570-f5236b46ee10_784x408.jpeg)
+
+
+* ### Final results when clicking start
+![](https://github.com/B-O-Y-group/OOP-Ex3/blob/Oron/wiki/27e49846-fb74-4c4e-b859-ce931e59ed8e_784x409.jpeg)
 
 you can see the code we wrote here: [TSP](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/GraphAlgo.py#L255)
 
