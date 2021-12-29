@@ -4,4 +4,4 @@
 
 Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz   2.59 GHz
 
-32.0 GB RAM 
+32GB DDR4 2666MHz RAM
