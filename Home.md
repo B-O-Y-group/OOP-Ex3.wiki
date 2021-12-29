@@ -14,3 +14,7 @@ The current project deals with " Directed weighted graph " in python
 * [TSP](https://github.com/B-O-Y-group/OOP-Ex3/wiki/Algorithm#tsp)
 * [CenterPoint](https://github.com/B-O-Y-group/OOP-Ex3/wiki/Algorithm#centerpoint)
 
+## Comparing the runtime of the algorithms in **Java** vs **Peyton**
+
+![](https://github.com/B-O-Y-group/OOP-Ex3/blob/Oron/wiki/%D7%9E%D7%A6%D7%92%D7%AA1.png)
+
