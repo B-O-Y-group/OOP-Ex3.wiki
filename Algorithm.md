@@ -35,6 +35,10 @@ We will then take the route with the lowest weight of all the routes we received
 
 Running time: O(2^n*n^2)
 
+# Algorithm in the graphical interface:
+
+![](https://github.com/B-O-Y-group/OOP-Ex3/blob/Oron/wiki/tsp.png)
+
 you can see the code we wrote here: [TSP](https://github.com/B-O-Y-group/OOP-Ex3/blob/master/src/GraphAlgo.py#L255)
 
 * ## Center Point
